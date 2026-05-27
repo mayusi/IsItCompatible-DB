@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-05-27T18:30:00Z",
+  "_comment": "Live community-submitted reports. The Android app fetches this over HTTPS once a day and merges into its local Room DB on top of the bundled seed. Empty arrays mean 'no overrides yet' — the bundled snapshot still ships everything users need offline. Reports added here override bundled entries with the same id; reports with new ids are appended.",
+  "games": [],
+  "emulators": [],
+  "presets": [],
+  "reports": [],
+  "drivers": []
+}
